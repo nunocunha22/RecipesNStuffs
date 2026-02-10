@@ -12,11 +12,13 @@ export default function PanquecasBaconQueijo() {
                     <h3>&#45;&#62; para 15 mini panquecas</h3>
                 </li>
                 <ul>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
+                    <li>240gr de farinha</li>
+                    <li>500ml de leite</li>
+                    <li>200gr de bacon (fatiado, naco ou até em cubos)</li>
+                    <li>2 ovos</li>
+                    <li>15gr de fermento em pó (preferencialmente peneirada antes de usar)</li>
+                    <li>200gr de queijo ralado</li>
+                    <li>sal e pimenta a gosto</li>
                 </ul>
             </ul>
             <ul>
@@ -24,9 +26,10 @@ export default function PanquecasBaconQueijo() {
                     <h2>Preparação</h2>
                 </li>
                 <ol>
-                    <li></li>
-                    <li></li>
-                    <li></li>
+                    <li>Cortar o bacon em pedaços pequenos.</li>
+                    <li>Juntar todos os ingredientes num liquidificador e bater até obter uma massa homogénea.</li>
+                    <li>O bacon e o queijo poderão ainda ficar com pedacinhos, mas não interfere em nada e podem absolutamente ficar assim </li>
+                    <li>Reservar umas 2h. Pode também ser usada de imediato, contudo a textura da panqueca não fica tão boa. </li>
                 </ol>
             </ul>
             <ul>
