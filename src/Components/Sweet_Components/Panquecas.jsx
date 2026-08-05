@@ -17,7 +17,7 @@ export default function Panquecas() {
                     aria-label="secondary tabs example"
                 >
                     <Tab value="1" label="Panquecas de Framboesa" />
-                    <Tab value="2" label="Pipocas Prozis" />
+                    <Tab value="2" label="Panquecas Prozis" />
                 </Tabs>
             </Box>
             <ul>
@@ -30,11 +30,13 @@ export default function Panquecas() {
                         <li>
                             <h3>Panquecas de framboesa</h3></li>
                         <ul>
-                            <li></li>
-                            <li></li>
-                            <li></li>
-                            <li></li>
-                            <li></li>
+                            <li>130ml de leite</li>
+                            <li>2 ovos</li>
+                            <li>180gr de framboesas (congeladas ou frescas)</li>
+                            <li>180gr de farinha</li>
+                            <li>8gr de fermento em pó</li>
+                            <li>15gr de manteiga derretida (opcional)</li>
+                            <li>15gr de açúcar (opcional)</li>
                         </ul>
                     </ul>
                 </Box>
@@ -51,19 +53,37 @@ export default function Panquecas() {
                     </ul>
                 </Box>
             </ul>
-            <ul>
-                <li>
-                    <h2>Preparação</h2>
-                    <div className="prepTime">&#x1F552; <p>preparação</p>10min</div>
-                    <div className="prepTime">&#x1F552; <p>descanso:</p>idealmente 2h, mas pode ser usado de imediato </div>
-                </li>
-                <ol>
-                    <li>Num liquidificador bater todos os ingredientes até obter uma mistura líquida e homogénea</li>
-                    <li>Colocar num recipiente e tapá-lo.</li>
-                    <li>Levar ao frigorifico por, no mínimo, 2h.</li>
-                    <li>Mesmo podendo ser usado imediatamnte, a textura depois de deixar a massa descansar é muito mais agradavél. </li>
-                </ol>
-            </ul>
+            <Box hidden={value !== "1"}>
+                <ul>
+                    <li>
+                        <h2>Preparação</h2>
+                        <div className="prepTime">&#x1F552; <p>preparação</p>10min</div>
+                        <div className="prepTime">&#x1F552; <p>descanso:</p>idealmente 2h, mas pode ser usado de imediato </div>
+                    </li>
+                    <ol>
+                        <li>Se usar framboesas congeladas, descongelé-las e triturá-las (peneirar se não se quiser um creme sem sementes). Fazer o mesmo processo para as framboesas frescas caso pretenda.</li>
+                        <li>Num liquidificador bater todos os ingredientes até obter uma mistura líquida e homogénea.</li>
+                        <li>Colocar num recipiente e tapá-lo.</li>
+                        <li>Levar ao frigorifico por, no mínimo, 2h.</li>
+                        <li>Mesmo podendo ser usado imediatamnte, a textura depois de deixar a massa descansar é muito mais agradavél. </li>
+                    </ol>
+                </ul>
+            </Box>
+            <Box hidden={value !== "2"}>
+                <ul>
+                    <li>
+                        <h2>Preparação</h2>
+                        <div className="prepTime">&#x1F552; <p>preparação</p>10min</div>
+                        <div className="prepTime">&#x1F552; <p>descanso:</p>idealmente 2h, mas pode ser usado de imediato </div>
+                    </li>
+                    <ol>
+                        <li>Num liquidificador bater todos os ingredientes até obter uma mistura líquida e homogénea.</li>
+                        <li>Colocar num recipiente e tapá-lo.</li>
+                        <li>Levar ao frigorifico por, no mínimo, 2h.</li>
+                        <li>Mesmo podendo ser usado imediatamnte, a textura depois de deixar a massa descansar é muito mais agradavél. </li>
+                    </ol>
+                </ul>
+            </Box>
             <ul>
                 <li>
                     <h2>Galeria de imagens</h2>

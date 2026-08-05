@@ -52,6 +52,7 @@ import Tiramisu from './Components/Sweet_Components/Tiramisù';
 import Panquecas from './Components/Sweet_Components/Panquecas';
 import Pudins from './Components/Sweet_Components/Pudins';
 import PanquecasBaconQueijo from './Components/Salty_Components/PanquecasBaconQueijo';
+import RecheioPistachio from './Components/Fillings_Components/Recheio_pistachio';
 
 
 function App() {
@@ -156,6 +157,7 @@ function App() {
           <Route path="recheios/recheio_caramelo" element={<RecheioCaramelo />} />
           <Route path="recheios/recheio_chocolate" element={<RecheioChocolate />} />
           <Route path="recheios/recheio_limao" element={<RecheioLimao />} />
+          <Route path="recheios/recheio_pistachio" element={<RecheioPistachio />} />
 
 
         </Routes>

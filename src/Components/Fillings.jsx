@@ -15,9 +15,33 @@ export default function Fillings() {
                 </Card>
                 <Card>
                     <CardContent>
+                        <Link className="listLink" href="recheios/recheio_baunilha">
+                            <img className="listPicture" src=".\pictures\recheioBaunilhaa.png" alt="recheio baunilha" />
+                            <h2>Recheio baunilha </h2>
+                        </Link>
+                    </CardContent>
+                </Card>
+                <Card>
+                    <CardContent>
+                        <Link className="listLink" href="recheios/recheio_chocolate">
+                            <img className="listPicture" src=".\pictures\recheioChocolatee.png" alt="recheio chocolate" />
+                            <h2>Recheio chocolate </h2>
+                        </Link>
+                    </CardContent>
+                </Card>
+                <Card>
+                    <CardContent>
                         <Link className="listLink" href="recheios/recheio_limao">
                             <img className="listPicture" src=".\pictures\recheioLimão.png" alt="recheio limão" />
                             <h2>Recheio limão </h2>
+                        </Link>
+                    </CardContent>
+                </Card>
+                <Card>
+                    <CardContent>
+                        <Link className="listLink" href="recheios/recheio_pistachio">
+                            <img className="listPicture" src=".\pictures\recheioPistachioo.png" alt="recheio pistachio" />
+                            <h2>Recheio pistáchio </h2>
                         </Link>
                     </CardContent>
                 </Card>
