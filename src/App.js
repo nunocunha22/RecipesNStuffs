@@ -53,6 +53,8 @@ import Panquecas from './Components/Sweet_Components/Panquecas';
 import Pudins from './Components/Sweet_Components/Pudins';
 import PanquecasBaconQueijo from './Components/Salty_Components/PanquecasBaconQueijo';
 import RecheioPistachio from './Components/Fillings_Components/Recheio_pistachio';
+import PaoAlho from './Components/Salty_Components/PaoAlho';
+import Brownies from './Components/Sweet_Components/Brownies';
 
 
 function App() {
@@ -124,6 +126,7 @@ function App() {
           <Route path="salgados/empadas" element={<Empadas />} />
           <Route path="salgados/panquecas" element={<PanquecasBaconQueijo />} />
           <Route path="salgados/waffles_bacon_e_queijo" element={<SaltyWaffles />} />
+          <Route path="salgados/pao_de_alho" element={<PaoAlho />} />
 
           {/* SWEET */}
 
@@ -132,6 +135,7 @@ function App() {
           <Route path="doces/bolachas_sem_ovo" element={<BolachasSemOvo />} />
           <Route path="doces/brigadeiros" element={<Brigadeiros />} />
           <Route path="doces/brioche" element={<Brioche />} />
+          <Route path="doces/brownies" element={<Brownies />} />
           <Route path="doces/butterCookies" element={<ButterCookies />} />
           <Route path="doces/cookies" element={<Cookies />} />
           <Route path="doces/crepes" element={<Crepes />} />

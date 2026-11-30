@@ -51,6 +51,14 @@ export default function Sweet() {
                 </Card>
                 <Card>
                     <CardContent>
+                        <Link className="listLink" href="doces/brownies">
+                            <img className="listPicture" src=".\pictures\BrownieChocolatee.png" alt="brownies" />
+                            <h2>Brownies</h2>
+                        </Link>
+                    </CardContent>
+                </Card>
+                <Card>
+                    <CardContent>
                         <Link className="listLink" href="doces/butterCookies">
                             <img className="listPicture" src=".\pictures\butterCookiess.png" alt="Butter cookies" />
                             <h2>Butter Cookies</h2>

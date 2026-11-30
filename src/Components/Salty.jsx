@@ -31,6 +31,14 @@ export default function Salty() {
                 </Card>
                 <Card>
                     <CardContent>
+                        <Link className="listLink" href="salgados/pao_de_alho">
+                            <img className="listPicture" src=".\pictures\PaoDeAlhoo.jpg" alt="Pão de alho" />
+                            <h2>Pão de alho</h2>
+                        </Link>
+                    </CardContent>
+                </Card>
+                <Card>
+                    <CardContent>
                         <Link className="listLink" href="salgados/waffles_bacon_e_queijo">
                             <img className="listPicture" src=".\pictures\SaltyWaffless.png" alt="Waffle salgado" />
                             <h2>Waffle bacon e queijo</h2>
