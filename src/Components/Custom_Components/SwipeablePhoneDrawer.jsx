@@ -22,8 +22,8 @@ export default function SwipeablePhoneDrawer({ open, onClose }) {
                         <Link href="doces">Doces</Link>
                         <Link href="recheios">Recheios</Link>
                         <Link href="salgados">Salgados</Link>
+                        <Link href="saudavel">Saudavél?</Link>
                         <Link href="atividades">Atividades</Link>
-                        <Link href="medidas">Medidas</Link>
                     </List>
                     <Button className="drawerClose" onClick={onClose}><FontAwesomeIcon icon={faXmark} /></Button>
                 </div>

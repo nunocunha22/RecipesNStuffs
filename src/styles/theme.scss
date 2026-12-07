@@ -34,10 +34,11 @@ code {
     position: fixed;
     top: 0;
     left: 0;
+    height: 50px;
     width: 100%;
     background-color: #282c34;
     padding: 8px;
-    // min-height: 5vh;
+    font-size: 22px;
     display: flex;
     align-items: center;
     justify-content: space-evenly;
@@ -50,6 +51,32 @@ a {
     color: inherit;
 }
 
+.App-header a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+    position: relative;
+}
+
+.App-header a:not(:last-child)::after {
+    content: '|';
+    color: white;
+    position: absolute;
+    right: -4px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.App-header a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.App-header a.active {
+    background-color: #0f3a91;
+}
+
 .sweetPicture {
     background-image: url(../../public/pictures/sweet.png);
     background-size: contain;
@@ -58,6 +85,18 @@ a {
 
 .saltyPicture {
     background-image: url(../../public/pictures/salty.png);
+    background-size: contain;
+    height: 100dvh;
+}
+
+.fillingsPicture {
+    background-image: url(../../public/pictures/Recheios.png);
+    background-size: contain;
+    height: 100dvh;
+}
+
+.healthyPicture {
+    background-image: url(../../public/pictures/Healthy.png);
     background-size: contain;
     height: 100dvh;
 }

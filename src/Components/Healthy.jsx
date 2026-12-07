@@ -3,37 +3,13 @@ import React from "react";
 
 export default function Healthy() {
     return (
-        <div className="saltyPicture">
+        <div className="healthyPicture">
             <div className="display-grid">
                 <Card>
                     <CardContent>
-                        <Link className="listLink" href="salgados/croque_monsieur">
-                            <img className="listPicture" src=".\pictures\croqueMonsieur1.png" alt="croque monsieur" />
-                            <h2>Croque Monsieur</h2>
-                        </Link>
-                    </CardContent>
-                </Card>
-                <Card>
-                    <CardContent>
-                        <Link className="listLink" href="salgados/empadas">
-                            <img className="listPicture" src=".\pictures\Empadas2.png" alt="Empadas" />
-                            <h2>Empadas de frango</h2>
-                        </Link>
-                    </CardContent>
-                </Card>
-                <Card>
-                    <CardContent>
-                        <Link className="listLink" href="salgados/panquecas">
-                            <img className="listPicture" src=".\pictures\PanquecasQueijoBaconn.png" alt="panqueca salgada" />
-                            <h2>Panquecas bacon e queijo</h2>
-                        </Link>
-                    </CardContent>
-                </Card>
-                <Card>
-                    <CardContent>
-                        <Link className="listLink" href="salgados/waffles_bacon_e_queijo">
-                            <img className="listPicture" src=".\pictures\SaltyWaffless.png" alt="Waffle salgado" />
-                            <h2>Waffle bacon e queijo</h2>
+                        <Link className="listLink" href="saudavel/pudim_proteico">
+                            <img className="listPicture" src=".\pictures\PudimProteicoo.jpg" alt="pudim" />
+                            <h2>Pudim Protéico</h2>
                         </Link>
                     </CardContent>
                 </Card>

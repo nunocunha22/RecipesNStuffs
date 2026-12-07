@@ -1,7 +1,7 @@
 import * as React from 'react';
 import './App.css';
 import './styles/theme.scss';
-import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { BrowserRouter, NavLink, Route, Routes } from 'react-router-dom';
 import Link from '@mui/material/Link';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faBars } from '@fortawesome/free-solid-svg-icons';
@@ -55,6 +55,8 @@ import PanquecasBaconQueijo from './Components/Salty_Components/PanquecasBaconQu
 import RecheioPistachio from './Components/Fillings_Components/Recheio_pistachio';
 import PaoAlho from './Components/Salty_Components/PaoAlho';
 import Brownies from './Components/Sweet_Components/Brownies';
+import PudimProteico from './Components/Healthy_Components/PudimProteico';
+import Healthy from './Components/Healthy';
 
 
 function App() {
@@ -96,76 +98,79 @@ function App() {
           </div>
         ) : (
           <div className="App-header">
-            <Link href="/">Homepage</Link>
-            <Link href="/doces">Doces</Link>
-            <Link href="/recheios">Recheios</Link>
-            <Link href="/salgados">Salgados</Link>
-            <Link href="/atividades">Atividades</Link>
-            <Link href="/medidas">Medidas</Link>
+            <NavLink to="/" className={({ isActive }) => (isActive ? 'active' : '')}>Homepage</NavLink>
+            <NavLink to="/doces" className={({ isActive }) => (isActive ? 'active' : '')}>Doces</NavLink>
+            <NavLink to="/recheios" className={({ isActive }) => (isActive ? 'active' : '')}>Recheios</NavLink>
+            <NavLink to="/salgados" className={({ isActive }) => (isActive ? 'active' : '')} >Salgados</NavLink>
+            <NavLink to="/saudavel" className={({ isActive }) => (isActive ? 'active' : '')}>Saudavél?</NavLink>
+            <NavLink to="/atividades" className={({ isActive }) => (isActive ? 'active' : '')}>Atividades</NavLink>
+            {/* <Link href="/medidas">Medidas</Link> */}
           </div>
         )}
       </header>
 
-      <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Homepage />} />
-          <Route path="/doces" element={<Sweet />} />
-          <Route path="/recheios" element={<Fillings />} />
-          <Route path="/salgados" element={<Salty />} />
-          <Route path="/atividades" element={<Activities />} />
-          <Route path="/medidas" element={<Measurements />} />
+      <Routes>
+        <Route path="/" element={<Homepage />} />
+        <Route path="/doces" element={<Sweet />} />
+        <Route path="/recheios" element={<Fillings />} />
+        <Route path="/salgados" element={<Salty />} />
+        <Route path="/saudavel" element={<Healthy />} />
+        <Route path="/atividades" element={<Activities />} />
+        {/* <Route path="/medidas" element={<Measurements />} /> */}
 
-          {/* ACTIVITIES */}
+        {/* ACTIVITIES */}
 
-          <Route path="atividades/massinha_nuvem" element={<MassinhaNuvem />} />
-          <Route path="atividades/slime_com_chia" element={<ChiaSlime />} />
+        <Route path="atividades/massinha_nuvem" element={<MassinhaNuvem />} />
+        <Route path="atividades/slime_com_chia" element={<ChiaSlime />} />
 
-          {/* SALTY */}
+        {/* SALTY */}
 
-          <Route path="salgados/croque_monsieur" element={<CroqueMonsieur />} />
-          <Route path="salgados/empadas" element={<Empadas />} />
-          <Route path="salgados/panquecas" element={<PanquecasBaconQueijo />} />
-          <Route path="salgados/waffles_bacon_e_queijo" element={<SaltyWaffles />} />
-          <Route path="salgados/pao_de_alho" element={<PaoAlho />} />
+        <Route path="salgados/croque_monsieur" element={<CroqueMonsieur />} />
+        <Route path="salgados/empadas" element={<Empadas />} />
+        <Route path="salgados/panquecas" element={<PanquecasBaconQueijo />} />
+        <Route path="salgados/waffles_bacon_e_queijo" element={<SaltyWaffles />} />
+        <Route path="salgados/pao_de_alho" element={<PaoAlho />} />
 
-          {/* SWEET */}
+        {/* SWEET */}
 
-          <Route path="doces/biscoitosAvelã" element={<BiscoitosAvelã />} />
-          <Route path="doces/bolachas" element={<Bolachas />} />
-          <Route path="doces/bolachas_sem_ovo" element={<BolachasSemOvo />} />
-          <Route path="doces/brigadeiros" element={<Brigadeiros />} />
-          <Route path="doces/brioche" element={<Brioche />} />
-          <Route path="doces/brownies" element={<Brownies />} />
-          <Route path="doces/butterCookies" element={<ButterCookies />} />
-          <Route path="doces/cookies" element={<Cookies />} />
-          <Route path="doces/crepes" element={<Crepes />} />
-          <Route path="doces/cupcakes" element={<Cupcakes />} />
-          <Route path="doces/donuts" element={<Donuts />} />
-          <Route path="doces/macarrons" element={<Macarrons />} />
-          <Route path="doces/miniCheesecakes" element={<MiniCheesecakes />} />
-          <Route path="doces/mousse_chocolate" element={<MousseChocolate />} />
-          <Route path="doces/palmiers" element={<Palmiers />} />
-          <Route path="doces/panquecas" element={<Panquecas />} />
-          <Route path="doces/pipocas" element={<Pipocas />} />
-          <Route path="doces/pudins" element={<Pudins />} />
-          <Route path="doces/suspiros" element={<Suspiros />} />
-          <Route path="doces/tiramisu" element={<Tiramisu />} />
-          <Route path="doces/vienneta" element={<Vienneta />} />
-          <Route path="doces/waffles" element={<Waffles />} />
-          <Route path="doces/yalanci" element={<Yalanci />} />
+        <Route path="doces/biscoitosAvelã" element={<BiscoitosAvelã />} />
+        <Route path="doces/bolachas" element={<Bolachas />} />
+        <Route path="doces/bolachas_sem_ovo" element={<BolachasSemOvo />} />
+        <Route path="doces/brigadeiros" element={<Brigadeiros />} />
+        <Route path="doces/brioche" element={<Brioche />} />
+        <Route path="doces/brownies" element={<Brownies />} />
+        <Route path="doces/butterCookies" element={<ButterCookies />} />
+        <Route path="doces/cookies" element={<Cookies />} />
+        <Route path="doces/crepes" element={<Crepes />} />
+        <Route path="doces/cupcakes" element={<Cupcakes />} />
+        <Route path="doces/donuts" element={<Donuts />} />
+        <Route path="doces/macarrons" element={<Macarrons />} />
+        <Route path="doces/miniCheesecakes" element={<MiniCheesecakes />} />
+        <Route path="doces/mousse_chocolate" element={<MousseChocolate />} />
+        <Route path="doces/palmiers" element={<Palmiers />} />
+        <Route path="doces/panquecas" element={<Panquecas />} />
+        <Route path="doces/pipocas" element={<Pipocas />} />
+        <Route path="doces/pudins" element={<Pudins />} />
+        <Route path="doces/suspiros" element={<Suspiros />} />
+        <Route path="doces/tiramisu" element={<Tiramisu />} />
+        <Route path="doces/vienneta" element={<Vienneta />} />
+        <Route path="doces/waffles" element={<Waffles />} />
+        <Route path="doces/yalanci" element={<Yalanci />} />
 
-          {/* FILLINGS */}
+        {/* FILLINGS */}
 
-          <Route path="recheios/caramelo_morango" element={<CarameloMorango />} />
-          <Route path="recheios/recheio_baunilha" element={<RecheioBaunilha />} />
-          <Route path="recheios/recheio_caramelo" element={<RecheioCaramelo />} />
-          <Route path="recheios/recheio_chocolate" element={<RecheioChocolate />} />
-          <Route path="recheios/recheio_limao" element={<RecheioLimao />} />
-          <Route path="recheios/recheio_pistachio" element={<RecheioPistachio />} />
+        <Route path="recheios/caramelo_morango" element={<CarameloMorango />} />
+        <Route path="recheios/recheio_baunilha" element={<RecheioBaunilha />} />
+        <Route path="recheios/recheio_caramelo" element={<RecheioCaramelo />} />
+        <Route path="recheios/recheio_chocolate" element={<RecheioChocolate />} />
+        <Route path="recheios/recheio_limao" element={<RecheioLimao />} />
+        <Route path="recheios/recheio_pistachio" element={<RecheioPistachio />} />
 
+        {/* FILLINGS */}
 
-        </Routes>
-      </BrowserRouter>
+        <Route path="saudavel/pudim_proteico" element={<PudimProteico />} />
+
+      </Routes>
     </div>
   );
 }

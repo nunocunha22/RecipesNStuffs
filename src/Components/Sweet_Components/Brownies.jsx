@@ -42,6 +42,7 @@ export default function Brownies() {
                             <li>100gr de chocolate em pó</li>
                             <li>140gr de farinha de trigo</li>
                             <li>Pitada de sal</li>
+                            <li>1 colher de sopa de aroma baunilha (ocpional)</li>
                         </ul>
                     </ul>
                 </Box>
@@ -79,6 +80,7 @@ export default function Brownies() {
                         <ol>
                             <li>Pré-aqueça o forno a 170ºC</li>
                             <li>Coloque todos os ovos num recipiente e bata um pouco.</li>
+                            <li>Junte o aroma de baunilha.</li>
                             <li>Despeje o açúcar e bata bem.</li>
                             <li>Noutro recipiente, coloque o chocolate picado e a manteiga, e derreta.</li>
                             <li>Espere arrefecer um pouco e coloque todo o chocolate e manteiga na mistura de ovos e açúcar.</li>
@@ -114,40 +116,32 @@ export default function Brownies() {
                     <h2>Galeria de imagens</h2>
                 </li>
             </ul>
-            {/* <div className="display-grid-pic">
+            <div className="display-grid-pic">
                 <Card>
                     <CardContent>
-                        <Link href="/pictures/piocasVerdes.png" rel="noopener noreferrer">
-                            <img className="listPictureComponents" src="\pictures\piocasVerdes.png" alt="Pipocas verdes" />
+                        <Link href="/pictures/BrownieChocolate1.png" rel="noopener noreferrer">
+                            <img className="listPictureComponents" src="\pictures\BrownieChocolate1.png" alt="Brownie Chocolate" />
                         </Link>
-                        <h2>Pipocas verdes</h2>
+                        <h2>Brownie de Chocolate</h2>
                     </CardContent>
                 </Card>
                 <Card>
                     <CardContent>
-                        <Link href="/pictures/pipocasDoces.png" rel="noopener noreferrer">
-                            <img className="listPictureComponents" src="\pictures\pipocasDoces.png" alt="Pipocas Doces" />
+                        <Link href="/pictures/BrownieChocolate2.png" rel="noopener noreferrer">
+                            <img className="listPictureComponents" src="\pictures\BrownieChocolate2.png" alt="Brownie Chocolate" />
                         </Link>
-                        <h2>Pipocas doces</h2>
+                        <h2>Brownie de Chocolate</h2>
                     </CardContent>
                 </Card>
                 <Card>
                     <CardContent>
-                        <Link href="/pictures/pipocas_coloridas.png" rel="noopener noreferrer">
-                            <img className="listPictureComponents" src="\pictures\pipocas_coloridas.png" alt="pipocas coloridas" />
+                        <Link href="/pictures/BrownieLimao1.png" rel="noopener noreferrer">
+                            <img className="listPictureComponents" src="\pictures\BrownieLimao1.png" alt="Brownie Limão" />
                         </Link>
-                        <h2>Pipocas coloridas</h2>
+                        <h2>Brownie de Limão</h2>
                     </CardContent>
                 </Card>
-                <Card>
-                    <CardContent>
-                        <Link href="/pictures/testeGota.png" rel="noopener noreferrer">
-                            <img className="listPictureComponents" src="\pictures\testeGota.png" alt="Ponto teste gota" />
-                        </Link>
-                        <h2>Teste gota</h2>
-                    </CardContent>
-                </Card>
-            </div> */}
+            </div>
         </div>
     )
 

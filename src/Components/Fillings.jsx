@@ -3,7 +3,7 @@ import React from "react";
 
 export default function Fillings() {
     return (
-        <div className="saltyPicture">
+        <div className="fillingsPicture">
             <div className="display-grid">
                 <Card>
                     <CardContent>
